@@ -14,7 +14,7 @@ stages {
     stage('2. Application Build & Test') {
         steps {
             echo "Verifying Python syntax..."
-            bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
+            bat 'C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe'
         }
     }
     stage('3. Build & Tag Docker Image') {
